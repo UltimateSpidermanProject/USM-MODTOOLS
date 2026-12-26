@@ -1,0 +1,35 @@
+# Build output
+bin/
+obj/
+build/
+release/
+*.zip
+*.pdb
+
+# Editors and system
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.log
+
+# Files of the game: never publish them
+*.[Pp][Cc][Pp][Aa][Cc][Kk]
+*.[Pp][Aa][Kk]
+*.[Dd][Dd][Ss]
+[Uu][Ss][Mm].[Ee][Xx][Ee]
+binkw32.dll
+_respaldo_UsmModTool/
+
+# Models exported from the game or being worked on (the example is ours)
+*.glb
+*.gltf
+*.fbx
+*.blend
+*.blend[0-9]*
+!example/*.glb
